@@ -27,6 +27,8 @@ Nhện Hóa Học
 Thần Đèn Aladin
 Chiến Binh Thép
 Người Đá Vàng
+Chu Tước 
+Phù Thủy
 
 3. PB Sự kiện
 Phong Ấn Không Gian
@@ -37,6 +39,7 @@ Thành Tuyết
 Đấu Trường Dũng Sĩ
 Bạch Tuộc
 Huyền Vũ
+Bạch Hổ
 
 4. PB Cao cấp
 Thiên Cơ Nữ Đế
